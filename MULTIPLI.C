@@ -1,0 +1,12 @@
+#include <stdio.h>
+#include <conio.h>
+void main()
+{
+int a,b,multiplication;
+clrscr();
+printf("enter two number:");
+scanf("%d%d",&a,b);
+multiplication=a*b;
+printf("multiplication=%d",multiplication);
+getch();
+}
