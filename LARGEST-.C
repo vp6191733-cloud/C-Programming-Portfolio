@@ -2,21 +2,21 @@
 #include <conio.h>
 void main()
 {
-int a,b;
+int a,b,c;
 clrscr();
-printf("enter two number:");
-scanf("%d%d",&a,&b);
-if(a>b)
+printf("enter the numbers:");
+scanf("%d%d%d",&a,&b,&c);
+if(a>b&&b>c)
 {
 printf("A is largest");
 }
-else if(b>a)
+else if(b>a&&b>c)
 {
-printf("Bis largest");
+printf("B is largest");
 }
-else
+else if(c>a&&c>b)
 {
-printf("both number are equal");
+printf("C is largest");
 }
 getch();
 }
